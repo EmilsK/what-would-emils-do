@@ -12,7 +12,7 @@ Run this over the thing itself (the screen, the page, the copy), not over the pl
 8. Are the edge cases here: empty, loading, error, long names, what a person without permission sees, and whatever each button opens next?
 9. Is the copy plain B1 English, in sentence case, with Title Case only on English actions, and no "user", "error", "failed", "invalid", "Read more" or "this field is required"? Do errors say what to do next, do limits say what is possible, and does each label sit outside its field?
 10. Is every value (size, opacity, colour, spacing) from the system, not an ad-hoc number?
-11. Is every destructive action last, in its own group, quiet in the list, red only on the confirm step, confirmed, with a footnote?
+11. Is every destructive action last, in its own group, red only where the platform shows destructive actions, confirmed in the platform's own dialog, with a footnote?
 12. Does hover only darken the background or add a hairline, and does nothing pop, jump, flicker or load white before it animates?
 13. Does the content fit its frame: no accidental scroll for a few items, nothing cropped, nothing hanging out?
 14. Is there warmth from colour or light anywhere (a tint, a soft gradient, a lit surface), or is it white boxes on white? Does every fact the person needs survive the removing?
